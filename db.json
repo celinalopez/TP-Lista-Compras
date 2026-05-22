@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Leche",
+      "quantity": 2,
+      "unit": "litros",
+      "done": false
+    },
+    {
+      "id": 2,
+      "name": "Pan integral",
+      "quantity": 1,
+      "unit": "unidades",
+      "done": false
+    },
+    {
+      "id": 3,
+      "name": "Arroz",
+      "quantity": 1,
+      "unit": "kg",
+      "done": false
+    },
+    {
+      "id": 4,
+      "name": "Aceite de girasol",
+      "quantity": 1,
+      "unit": "litros",
+      "done": false
+    },
+    {
+      "id": 5,
+      "name": "Tomates",
+      "quantity": 500,
+      "unit": "g",
+      "done": true
+    },
+    {
+      "name": "Fideos",
+      "quantity": 1,
+      "unit": "paquetes",
+      "done": false,
+      "id": 6
+    }
+  ]
+}
